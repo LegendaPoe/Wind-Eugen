@@ -41,3 +41,15 @@
 
 ## Нормализация
 Название жанра вынесено в справочник `genres`, чтобы не дублировать его в каждом фильме.
+
+## ER-диаграмма (Mermaid)
+
+```mermaid
+erDiagram
+    GENRES ||--o{ FILMS : "определяет жанр"
+    FILMS ||--o{ COPIES : "имеет экземпляры"
+    CLIENTS ||--o{ BOOKINGS : "оформляет"
+    EMPLOYEES ||--o{ BOOKINGS : "оформляет"
+    BOOKINGS ||--o{ BOOKING_ITEMS : "содержит"
+    COPIES ||--o{ BOOKING_ITEMS : "входит в"
+```
