@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прокат - рабочее место</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Прокат "Северный ветер"</h1>
+      <p class="subtitle">Экземпляры в прокате</p>
+    </div>
+    <div class="badge">Просрочено: 2 выдачи</div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Поиск экземпляров</h2>
+      <input id="searchInput" type="text" placeholder="Введите название фильма...">
+      <ul id="filmsList" class="list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Оформить бронь</h2>
+      <form id="bookingForm" class="form">
+        <label>ID клиента
+          <input type="number" id="clientId" value="1" min="1" required>
+        </label>
+        <label>ID экземпляра
+          <input type="number" id="copyId" value="1" min="1" required>
+        </label>
+        <button type="submit">Забронировать</button>
+      </form>
+      <p id="formMessage" class="message"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Отчёт: лента событий</h2>
+      <table class="table">
+        <thead>
+          <tr><th>Время</th><th>Событие</th><th>Экземпляр</th></tr>
+        </thead>
+        <tbody id="eventsTable"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
