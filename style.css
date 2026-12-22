@@ -54,7 +54,7 @@ button {
   margin-top: 8px;
 }
 button:hover { background: #cf4938; }
-.form { display: grid; gap: 10px; max-width: 320px; }
+.form { display: grid; gap: 10px; max-width: 380px; }
 .list { list-style: none; padding: 0; margin: 12px 0 0; }
 .list li {
   display: flex;
